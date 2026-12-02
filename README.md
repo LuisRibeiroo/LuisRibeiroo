@@ -32,7 +32,7 @@ Flutter apps I design, build and release end to end. Live on the App Store, in i
 ## Latest activity
 
 <!--RECENT:START-->
-- [**hairline_icons_flutter**](https://github.com/LuisRibeiroo/hairline_icons_flutter) · `Dart` · pushed 2026-11-30
+- [**hairline_icons_flutter**](https://github.com/LuisRibeiroo/hairline_icons_flutter) — Hairline Icons for Flutter: 1000 outline and solid vector icons · `Dart` · pushed 2026-11-30
 - [**skills**](https://github.com/LuisRibeiroo/skills) · `JavaScript` · pushed 2026-11-24
 - [**spmx**](https://github.com/LuisRibeiroo/spmx) · `Swift` · release v0.2.4 · pushed 2026-11-19
 - [**homebrew-tap**](https://github.com/LuisRibeiroo/homebrew-tap) · `Ruby` · pushed 2026-11-17
