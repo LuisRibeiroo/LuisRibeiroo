@@ -7,7 +7,7 @@ I lead mobile at [Raise](https://www.raise.com/) and take Flutter apps from arch
 * 99.8%+ crash-free apps in production at Raise, -15% Android / -20% iOS bundle sizes, and -15% CI time using [spmx](https://spmx.io).
 * Previously led Light/Dark theme migration and icon package optimization on XP Inc.'s SOMA Design System.
 
-[LinkedIn](https://www.linkedin.com/in/juniorribeiroo/) · [Email](mailto:main@luisribeiro.tech) · [spmx.io](https://spmx.io)
+[LinkedIn](https://www.linkedin.com/in/luisribeiro-tech/) · [Email](mailto:main@luisribeiro.tech) · [spmx.io](https://spmx.io)
 
 ---
 
