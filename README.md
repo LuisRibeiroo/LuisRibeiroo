@@ -4,6 +4,9 @@
 
 I lead mobile at [Raise](https://www.raise.com/) and take Flutter apps from architecture to store release. I care about the loop around the code: fast builds, repeatable releases, and tests that catch regressions before review. Lately that loop includes AI agents.
 
+* 99.8%+ crash-free apps in production at Raise, -15% Android / -20% iOS bundle sizes, and -15% CI time using [spmx](https://spmx.io).
+* Previously led Light/Dark theme migration and icon package optimization on XP Inc.'s SOMA Design System.
+
 [LinkedIn](https://www.linkedin.com/in/juniorribeiroo/) · [Email](mailto:main@luisribeiro.tech) · [spmx.io](https://spmx.io)
 
 ---
@@ -17,10 +20,11 @@ I lead mobile at [Raise](https://www.raise.com/) and take Flutter apps from arch
 
 ## Selected projects
 
-| Project | What it does |
-| :-- | :-- |
-| [**spmx**](https://github.com/LuisRibeiroo/spmx) | Faster Swift Package Manager. Global APFS copy-on-write store, LLVM CAS compilation cache and transparent shims for Swift, Xcode and Flutter. `brew install LuisRibeiroo/tap/spmx` |
-| [**skills**](https://github.com/LuisRibeiroo/skills) | Agent skills for app workflows: Flutter bootstrap, PRD generator, run-app, design-system and store-CLI setup. |
+| Project | What it does | Impact |
+| :-- | :-- | :-- |
+| [**spmx**](https://github.com/LuisRibeiroo/spmx) | Global APFS copy-on-write SwiftPM store + LLVM CAS cache for Swift, Xcode & Flutter. `brew install LuisRibeiroo/tap/spmx` | **40–50% disk savings** locally; **-15% CI build time** in production at Raise |
+| [**hairline_icons_flutter**](https://github.com/LuisRibeiroo/hairline_icons_flutter) | 1,000 outline + solid vector icons rendered as Dart `CustomPainter` constants (`pub.dev`). | **Zero runtime SVG parsing**, tree-shaken release builds, automatic optical sizing |
+| [**skills**](https://github.com/LuisRibeiroo/skills) | Reusable agent skills for spec-driven Flutter workflows (bootstrap, PRD, design system, store CLIs). | Powers **~2-week idea-to-App-Store** indie shipping cycles |
 
 ## Apps in the stores
 
@@ -28,6 +32,8 @@ Flutter apps I design, build and release end to end. Live on the App Store, in i
 
 - [**KinMed: Medication Tracker**](https://apps.apple.com/us/app/kinmed-medication-tracker/id6762242844)
 - [**Baby Contrast: Sensory Games**](https://apps.apple.com/us/app/baby-contrast-sensory-games/id6758561321)
+
+> Flutter apps designed, built, and shipped from idea to App Store in ~2 weeks each using spec-driven AI workflows (live on App Store; Google Play internal testing).
 
 ## Latest activity
 
@@ -55,6 +61,8 @@ Flutter apps I design, build and release end to end. Live on the App Store, in i
 <br>
 
 **Engenheiro Mobile e Tech Lead** na [Raise](https://www.raise.com/). Levo apps Flutter da arquitetura até a publicação nas lojas. Cuido do ciclo em volta do código: builds rápidos, releases repetíveis e testes que pegam regressões antes do review. Hoje esse ciclo inclui agentes de IA.
+
+* 99,8%+ crash-free, -15% CI com spmx, 40–50% economia em disco, ~2 semanas da ideia à App Store
 
 - **IA dentro do processo.** Spec primeiro (PRD, plano, implementação por agentes), com regras por repositório e [skills de agentes](https://github.com/LuisRibeiroo/skills) reutilizáveis.
 - **Testes com apoio de IA.** Agentes rascunham testes unitários e de widget, exploram casos de borda e revisam diffs. A decisão final do que vai para produção é minha.
