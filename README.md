@@ -38,11 +38,11 @@ Flutter apps I design, build and release end to end. Live on the App Store, in i
 ## Latest activity
 
 <!--RECENT:START-->
-- [**spmx**](https://github.com/LuisRibeiroo/spmx) · `Swift` · release v0.2.10 · pushed 2026-12-14
+- [**cleat**](https://github.com/LuisRibeiroo/cleat) — Menu bar app for macOS to run apps on Devices, read their logs, and drive them from a command line for agents · `Swift` · release v0.1.0 · pushed 2026-12-15
+- [**homebrew-tap**](https://github.com/LuisRibeiroo/homebrew-tap) · `Ruby` · pushed 2026-12-15
+- [**spmx**](https://github.com/LuisRibeiroo/spmx) · `Swift` · release v0.2.11 · pushed 2026-12-15
 - [**hairline_icons_flutter**](https://github.com/LuisRibeiroo/hairline_icons_flutter) — Hairline Icons for Flutter: 1000 outline and solid vector icons · `Dart` · pushed 2026-11-30
 - [**skills**](https://github.com/LuisRibeiroo/skills) · `JavaScript` · pushed 2026-11-24
-- [**homebrew-tap**](https://github.com/LuisRibeiroo/homebrew-tap) · `Ruby` · pushed 2026-11-17
-- [**tester-swarm**](https://github.com/LuisRibeiroo/tester-swarm) · `Dart` · pushed 2026-11-15
 <!--RECENT:END-->
 
 ## Stack
