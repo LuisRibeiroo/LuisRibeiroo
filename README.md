@@ -23,6 +23,7 @@ I lead mobile at [Raise](https://www.raise.com/) and take Flutter apps from arch
 | Project | What it does | Impact |
 | :-- | :-- | :-- |
 | [**spmx**](https://github.com/LuisRibeiroo/spmx) | Global APFS copy-on-write SwiftPM store + LLVM CAS cache for Swift, Xcode & Flutter. `brew install LuisRibeiroo/tap/spmx` | **40–50% disk savings** locally; **-15% CI build time** in production at Raise |
+| [**cleat**](https://github.com/LuisRibeiroo/cleat) | macOS menu bar app + `cleat` CLI to boot iOS/Android devices, run Flutter & native apps, stream logs, and capture screens. `brew install --cask luisribeiroo/tap/cleat` | **Run mobile apps & inspect logs without Xcode/Android Studio open**, plus a CLI surface for AI agents |
 | [**hairline_icons_flutter**](https://github.com/LuisRibeiroo/hairline_icons_flutter) | 1,000 outline + solid vector icons rendered as Dart `CustomPainter` constants (`pub.dev`). | **Zero runtime SVG parsing**, tree-shaken release builds, automatic optical sizing |
 | [**skills**](https://github.com/LuisRibeiroo/skills) | Reusable agent skills for spec-driven Flutter workflows (bootstrap, PRD, design system, store CLIs). | Powers **~2-week idea-to-App-Store** indie shipping cycles |
 
@@ -69,7 +70,7 @@ Flutter apps I design, build and release end to end. Live on the App Store, in i
 - **Releases pelo terminal.** Envios para App Store Connect e Google Play rodam por CLI.
 - **Ferramentas próprias.** Quando um fluxo atrasa o time, eu construo a solução e abro o código.
 
-Projetos: **spmx** (Swift Package Manager mais rápido, com store global APFS e cache LLVM CAS) e **skills** (skills de agentes para fluxos de apps Flutter).
+Projetos: [**spmx**](https://github.com/LuisRibeiroo/spmx) (store global APFS e cache LLVM CAS para SwiftPM), [**cleat**](https://github.com/LuisRibeiroo/cleat) (menu bar macOS + CLI para rodar apps iOS/Android/Flutter e ler logs sem abrir Xcode/Android Studio) e [**skills**](https://github.com/LuisRibeiroo/skills) (skills de agentes para fluxos Flutter).
 
 Apps: [KinMed](https://apps.apple.com/us/app/kinmed-medication-tracker/id6762242844) e [Baby Contrast](https://apps.apple.com/us/app/baby-contrast-sensory-games/id6758561321), na App Store e em teste interno no Google Play.
 
